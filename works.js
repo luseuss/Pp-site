@@ -56,7 +56,6 @@ const WORKS = [
     title: "[Maru_2]【Ado】好きでいて[motion Graphics]",
     meta: "2026 · typo,motion graphics,합작",
     tags: ["MV"],
-    featured: true,
   },
   {
     order: 4,
@@ -71,6 +70,21 @@ const WORKS = [
     title: "[Maru_2] Bol4- 'Find You' [motion Graphics]",
     meta: "2026 · typo,motion graphics",
     tags: ["MV"],
+  },
+  {
+    order: 6,
+    url: "https://youtu.be/1uc2Wv5sE18?si=cfGbsltZ8Kdbq9S_",
+    title: "[Maru_2]【MV】overdose - natori [motion Graphics]",
+    meta: "2026 ·  모션그래픽",
+    tags: ["MV"],
+    featured: true,
+  },
+  {
+    order: 7,
+    url: "https://youtu.be/1hNV6tcVgYs?si=V7afOdaLVovJ2nN-",
+    title: "애니메이션 '향기로운 꽃은 늠름하게 핀다' | Title Sequence",
+    meta: "2026 · 타이틀 시퀀스",
+    tags: ["AI","Title Sequence"],
   },
 
   // ▼ 직접 올린 mp4 예시 (쓰려면 앞의 // 를 지우고 파일 이름을 맞추세요)
