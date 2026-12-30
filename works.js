@@ -37,20 +37,6 @@
 const WORKS = [
   {
     order: 1,
-    url: "https://youtu.be/1hg-1oWWnmM",
-    title: "[MaRu_2] DECO 27×堀江晶太kemu   セカイ feat  初音ミク",
-    meta: "2026 · Ai · Motion Graphics",
-    tags: ["AI","MV"],
-  },
-  {
-    order: 2,
-    url: "https://youtu.be/4AwmeHuD2WU?si=6G8olNLFgk3s_1UH",
-    title: "[Maru_2] 9Lana - プロポーズ[motion Graphics]",
-    meta: "2026 · 모션그래픽",
-    tags: ["MV"],
-  },
-  {
-    order: 3,
     url: "https://youtu.be/GRSXjWZKfgw?si=YoyYFZGsU1pNfAiS&t=23",
     thumb: "thumbs/image-mvil3cds.jpg",
     title: "[Maru_2]【Ado】好きでいて[motion Graphics]",
@@ -58,21 +44,7 @@ const WORKS = [
     tags: ["MV"],
   },
   {
-    order: 4,
-    url: "https://youtu.be/QUdiDIH1u-g",
-    title: "[Maru_2] ryo (supercell) / メルト CPK! Remix (初音ミク ver.) [motion Graphics]",
-    meta: "2026 · typo,motion graphics",
-    tags: ["MV"],
-  },
-  {
-    order: 5,
-    url: "https://youtu.be/d2Ha2hTR_Ic",
-    title: "[Maru_2] Bol4- 'Find You' [motion Graphics]",
-    meta: "2026 · typo,motion graphics",
-    tags: ["MV"],
-  },
-  {
-    order: 6,
+    order: 2,
     url: "https://youtu.be/1uc2Wv5sE18?si=cfGbsltZ8Kdbq9S_",
     title: "[Maru_2]【MV】overdose - natori [motion Graphics]",
     meta: "2026 ·  모션그래픽",
@@ -80,11 +52,39 @@ const WORKS = [
     featured: true,
   },
   {
-    order: 7,
+    order: 3,
     url: "https://youtu.be/1hNV6tcVgYs?si=V7afOdaLVovJ2nN-",
     title: "애니메이션 '향기로운 꽃은 늠름하게 핀다' | Title Sequence",
     meta: "2026 · 타이틀 시퀀스",
     tags: ["AI","Title Sequence"],
+  },
+  {
+    order: 4,
+    url: "https://youtu.be/4AwmeHuD2WU?si=6G8olNLFgk3s_1UH",
+    title: "[Maru_2] 9Lana - プロポーズ[motion Graphics]",
+    meta: "2026 · 모션그래픽",
+    tags: ["MV"],
+  },
+  {
+    order: 5,
+    url: "https://youtu.be/1hg-1oWWnmM",
+    title: "[MaRu_2] DECO 27×堀江晶太kemu   セカイ feat  初音ミク",
+    meta: "2026 · Ai · Motion Graphics",
+    tags: ["AI","MV"],
+  },
+  {
+    order: 6,
+    url: "https://youtu.be/QUdiDIH1u-g",
+    title: "[Maru_2] ryo (supercell) / メルト CPK! Remix (初音ミク ver.) [motion Graphics]",
+    meta: "2026 · typo,motion graphics",
+    tags: ["MV"],
+  },
+  {
+    order: 7,
+    url: "https://youtu.be/d2Ha2hTR_Ic",
+    title: "[Maru_2] Bol4- 'Find You' [motion Graphics]",
+    meta: "2026 · typo,motion graphics",
+    tags: ["MV"],
   },
 
   // ▼ 직접 올린 mp4 예시 (쓰려면 앞의 // 를 지우고 파일 이름을 맞추세요)
